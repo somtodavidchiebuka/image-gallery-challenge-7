@@ -170,6 +170,19 @@ body {
     grid-column: span 3;
 }
 
+/* GALLERY HOVER EFFECT */
+
+.gallery figure {
+    overflow: hidden;
+}
+
+.gallery img {
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
 
 
 /* FOOTER SECTION STYLES */
